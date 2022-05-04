@@ -1,3 +1,1 @@
-# Archivos
-
-[Ciclo 1](WikiPage)
+[[Link Text|WikiPage]]
