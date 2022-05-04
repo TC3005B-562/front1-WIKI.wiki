@@ -1,1 +1,1 @@
-footerrr
+Equipo 1 frontend
