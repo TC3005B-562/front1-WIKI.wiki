@@ -1,1 +1,1 @@
-Welcome to the front1-WIKI wiki!
+# Estrategia de aplicación del timelog y defectlog
