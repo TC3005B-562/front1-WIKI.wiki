@@ -1,1 +1,0 @@
-# Estrategia de aplicación del timelog y defectlog
