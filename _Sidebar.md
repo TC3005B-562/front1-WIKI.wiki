@@ -1,6 +1,6 @@
 ##### Módulo 1
 
-[Diagrama de componentes]()
+[Diagrama de componentes](https://drive.google.com/uc?id=1i8JnXIc28wzjuEYW-UCJV-g1R50xlvjD&export=download)
 
 ##### Módulo 2
 
