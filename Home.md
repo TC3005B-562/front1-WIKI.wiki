@@ -4,10 +4,14 @@
 
 ### Integrantes
 
-- Alejandro Hernandez Ramos
-- Christian Jesús González Ramírez
-- Marco Antonio Bosquez González
-- Manuel Hernandez
-- Bruno Passarette Santos
+Alejandro Hernandez Ramos
+
+Christian Jesús González Ramírez
+
+Marco Antonio Bosquez González
+
+Manuel Hernandez
+
+Bruno Passarette Santos
 
 </div>
