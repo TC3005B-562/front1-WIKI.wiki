@@ -1,12 +1,25 @@
+##### Módulo 1
+
+[Diagrama de componentes]()
+
+##### Módulo 2
+
 [Swagger documentation](https://app.swaggerhub.com/apis/makodemarco/Prueba/1.0.0)
+
+
+##### Módulo 3
 
 [Agent Views MVP](https://aws-rsh.herokuapp.com/)
 
-[Zip CRUD]()
+##### Módulo 4
 
-[Timelog y defectlog grupal](https://docs.google.com/spreadsheets/d/18HZCNgBs3fe9mVrEG-JOlmZ-yB9xMcSX/edit?usp=sharing&ouid=111171011828895270654&rtpof=true&sd=true)
+[Zip CRUD](https://drive.google.com/uc?id=1dQVMWWCGEFJn_HKCKNxudVLhK6u517TA&export=download)
 
-[Timelog y defectlog individual](https://docs.google.com/spreadsheets/d/1sWZFqpuJXW9JNpIIZdqSLUhvbVo3-a3c/edit?usp=sharing&ouid=111171011828895270654&rtpof=true&sd=true)
+##### Módulo 5
 
-[Checklist de defectos](https://docs.google.com/spreadsheets/d/1Nlp1CI6lzVzlg8r_FCAO97F0a77I_e1p/edit?usp=sharing&ouid=111171011828895270654&rtpof=true&sd=true)
+[Timelog](https://drive.google.com/uc?id=18HZCNgBs3fe9mVrEG-JOlmZ-yB9xMcSX&export=download)
+
+[Defectlog](https://drive.google.com/uc?id=1pQUK8Es26xq9NP35JHoIAOeCexNzxCbG&export=download)
+
+[Checklist de defectos](https://drive.google.com/uc?id=1Nlp1CI6lzVzlg8r_FCAO97F0a77I_e1p&export=download)
 

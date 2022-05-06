@@ -1,11 +1,13 @@
-Equipo frontend 1
+<div align="center">
 
-[Drive del Equipo](https://drive.google.com/drive/u/1/folders/1qiDxwoTDZPgY8nU6aMVXfULxl6SCcuDv)
+# Equipo frontend 1
 
-Integrantes:
+### Integrantes
 
 - Alejandro Hernandez Ramos
 - Christian Jesús González Ramírez
 - Marco Antonio Bosquez González
 - Manuel Hernandez
 - Bruno Passarette Santos
+
+</div>
