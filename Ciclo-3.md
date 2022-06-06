@@ -1,11 +1,17 @@
 <div align="center">
 
-# Fase de diseño del módulo asignado
+# Incremento Mínimo de Negocio por iteración
 
-[Timelog](https://drive.google.com/uc?id=18HZCNgBs3fe9mVrEG-JOlmZ-yB9xMcSX&export=download)
+[Timelog ciclo 3](https://docs.google.com/spreadsheets/d/18HZCNgBs3fe9mVrEG-JOlmZ-yB9xMcSX/edit?usp=sharing&ouid=111171011828895270654&rtpof=true&sd=true)
 
-[Defectlog](https://drive.google.com/uc?id=1pQUK8Es26xq9NP35JHoIAOeCexNzxCbG&export=download)
+[Timelog final](https://docs.google.com/spreadsheets/d/1d1FV3hCk_LsaYbd7VVKvmhy2ukh2VyNyeAFXXVehQ04/edit?usp=sharing)
 
-[Checklist de defectos](https://drive.google.com/uc?id=1Nlp1CI6lzVzlg8r_FCAO97F0a77I_e1p&export=download)
+[Defectlog ciclo 3](https://docs.google.com/spreadsheets/d/1pQUK8Es26xq9NP35JHoIAOeCexNzxCbG/edit?usp=sharing&ouid=111171011828895270654&rtpof=true&sd=true)
+
+[Defectlog final](https://docs.google.com/spreadsheets/d/1BoIZuneGnq_-HLU1geTHwxzH8xvOrzvh/edit?usp=sharing&ouid=111171011828895270654&rtpof=true&sd=true)
+
+[Mediciones TSP](https://docs.google.com/spreadsheets/d/1yyw-5wITP57ZtZ6BX50U4VgmMECOxet3/edit?usp=sharing&ouid=111171011828895270654&rtpof=true&sd=true)
+
+[Documentos de Casos de Prueba](https://docs.google.com/spreadsheets/d/1CZV_10kr_rac0G4IS40lNp3uciGcbPKw/edit?usp=sharing&ouid=111171011828895270654&rtpof=true&sd=true)
 
 </div>
