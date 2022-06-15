@@ -2,16 +2,14 @@
 
 # Equipo frontend 1
 
-## Integrantes
+### Integrantes
 
-#### Alejandro Hernandez Ramos
-
-#### Christian Jesús González Ramírez
-
-#### Marco Antonio Bosquez González
-
-#### Manuel Hernandez
-
-#### Bruno Passarette Santos
+| Name                  | Role        |
+| --------------------- | ----------- |
+| Christian González    | Development |
+| Alejandro Hernández   | Development |
+| Marco Antonio Bosquez | Development |
+| Manuel Hernández      | Development |
+| Bruno Passarette      | Development |
 
 </div>
