@@ -2,7 +2,7 @@
 
 # Equipo frontend 1
 
-### Integrantes
+## Integrantes
 
 #### Alejandro Hernandez Ramos
 
